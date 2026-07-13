@@ -1,0 +1,28 @@
+:root {
+    color-scheme: light;
+}
+
+body {
+    background-image: radial-gradient(circle at top right, rgba(144, 55, 73, 0.08), transparent 40%);
+}
+
+.skeleton {
+    position: relative;
+    overflow: hidden;
+    background-color: #e5e7eb;
+}
+
+.skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+    animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+    100% {
+        transform: translateX(100%);
+    }
+}
